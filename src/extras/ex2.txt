@@ -1,0 +1,54 @@
+// ---- MOVIES & TV ----
+@mov-disney-pixar
+=Big Hero 6|big hero six
+=Wreck-It Ralph|ralph|wreck it ralph 1
+=Snow White and the Seven Dwarfs|snow white and the seven dwarves
+=101 Dalmatians|one-oh-one dalmatians
+=Lilo & Stitch|stitch
+=The Princess and the Frog|princess and the frog
+=The Little Mermaid|little mermaid
+=Monsters, Inc.|monsters incorporated
+=WALL-E|wall e|wally
+=Zootopia|zootopia 1
+@mov-mcu
+3: Aunt May|may parker ; Quicksilver|pietro maximoff ; Green Goblin|norman osborn ; Doctor Octopus|doc ock|otto octavius ; Electro|max dillon ; MJ|michelle jones ; America Chavez ; Mobius|mobius m mobius ; Kingpin|wilson fisk ; Daredevil|matt murdock ; Mister Fantastic|reed richards ; Invisible Woman|sue storm ; Human Torch|johnny storm ; The Thing|ben grimm ; Galactus ; Silver Surfer|shalla-bal ; Doctor Doom|victor von doom|dr doom ; JARVIS|j.a.r.v.i.s. ; Professor X|charles xavier
+4: Hank Pym ; Cassie Lang ; Howard Stark ; Sharon Carter ; John Walker|us agent ; Thaddeus Ross|thunderbolt ross|general ross ; Ned Leeds ; Sandman|flint marko ; Lizard|curt connors ; Christine Palmer ; Monica Rambeau ; Ramonda ; Nakia ; M'Baku|mbaku ; Ajak ; Wenwu|the mandarin ; Katy ; Trevor Slattery ; Echo|maya lopez ; Sylvie ; Alligator Loki ; Captain Carter ; Talos ; Sentry|bob reynolds ; Red Hulk ; Blade ; Gambit ; Beast ; Colossus ; MODOK ; Punisher|frank castle ; Gorr the God Butcher|gorr
+5: Janet van Dyne ; Ayesha ; Friday ; Brock Rumlow|crossbones ; Alexander Pierce ; Arnim Zola ; Isaiah Bradley ; Betty Ross ; Flash Thompson ; Liz Allan ; Shocker ; Jimmy Woo ; Billy Maximoff|wiccan ; W'Kabi ; Everett Ross ; Ulysses Klaue|klaw ; Namora ; Phastos ; Makkari ; Druig ; Xialing ; Bruno Carrelli ; Laura Barton ; Khonshu ; Layla El-Faouly ; Arthur Harrow ; Steven Grant ; Ravonna Renslayer ; Miss Minutes ; Kid Loki ; Uatu the Watcher|the watcher|uatu ; Gravik ; Rio Vidal ; Sharon Davis ; Valentina Allegra de Fontaine|valentina ; Void ; Morgan Stark ; Franklin Richards ; Cassandra Nova ; Dogpool ; X-23|laura kinney ; Jubilee ; Negasonic Teenage Warhead|negasonic ; Vanessa ; Foggy Nelson ; Karen Page ; Elektra ; Bullseye ; Mantis
+6: Luis ; Bill Foster ; Stakar Ogord ; Martinex ; Aleta Ogord ; Charlie-27 ; Zeus ; Miek ; Topaz ; Maria Stark ; Edwin Jarvis ; Georges Batroc ; Dum Dum Dugan ; Abraham Erskine|dr erskine ; Jasper Sitwell ; Lemar Hoskins|battlestar ; Joaquin Torres ; Sabra ; Samuel Sterns|the leader ; Glenn Talbot ; Betty Brant ; Tinkerer ; Mac Gargan ; Clea ; Tommy Maximoff ; Zuri ; Attuma ; Aneka ; Gilgamesh ; Sprite ; Kro ; Dane Whitman ; Razor Fist ; Death Dealer ; Morris ; Nakia Bahadir ; Najma ; Eleanor Bishop ; Jack Duquesne ; Kazi ; Lila Barton ; Cooper Barton ; Nathaniel Barton ; Ammit ; Jake Lockley ; Hunter B-15 ; Victor Timely ; O.B. ; Casey ; Alioth ; Classic Loki ; Boastful Loki ; President Loki ; G'iah ; Soren ; Karli Morgenthau ; Sarah Wilson ; Alice Wu-Gulliver ; Jennifer Kale ; Lilia Calderu ; Jentorra ; Quaz ; Krylar ; Veb ; Yukio ; Blind Al ; Weasel ; Dopinder ; H.E.R.B.I.E.|herbie
+@mov-best-picture
+=Gone with the Wind|gwtw
+=The Silence of the Lambs|silence of the lambs
+=One Flew Over the Cuckoo's Nest|cuckoos nest|one flew over the cuckoos nest
+=Everything Everywhere All at Once|eeaao|everything everywhere
+=Slumdog Millionaire|slumdog
+=No Country for Old Men|no country
+=The Lord of the Rings: The Return of the King|return of the king|lord of the rings the return of the king|lotr rotk
+=The Sound of Music|sound of music
+=Dances with Wolves|dances with wolves
+@mov-simpsons
+=Comic Book Guy|jeff albertson
+3: Snake Jailbird|snake ; Dewey Largo|mr largo|largo ; Marvin Monroe|dr marvin monroe ; Jacqueline Bouvier; Manjula Nahasapeemapetilon|manjula
+4: Bernice Hibbert ; Eddie|officer eddie ; Lou|officer lou ; Jessica Lovejoy ; Elizabeth Hoover|ms hoover|mrs hoover ; Louie ; Luigi Risotto|luigi ; The Rich Texan|rich texan
+5: Wendell Borton|wendell ; Lewis Clark|lewis ; Mr. Bergstrom|bergstrom ; Ruth Powers ; Laura Powers ; Lindsey Naegle ; Allison Taylor ; Gabbo ; Mr. Teeny|mr teeny ; Cecil Terwilliger ; Ling Bouvier ; Sanjay ; Brother Faith ; Johnny Tightlips ; Legs ; Jimbo
+// ---- HISTORY ----
+@his-us-presidents
+=Abraham Lincoln|honest abe|abe
+=Joe Biden|joseph biden|joseph r biden|joseph robinette biden
+=Barack Obama|barack hussein obama|barack
+=Franklin D. Roosevelt|franklin delano roosevelt|fdr roosevelt
+=Gerald Ford|gerald r ford
+=George Washington|george washington president
+=Theodore Roosevelt|tr|teddy roosevelt
+=Ronald Reagan|ronald wilson reagan|the gipper
+@his-ww2-battles
+3: Operation Barbarossa|barbarossa ; Operation Torch|torch ; The Blitz|blitz ; Doolittle Raid ; Bombing of Dresden|dresden ; Sinking of the Bismarck|bismarck
+4: Operation Dragoon|dragoon ; Operation Chastise|dambusters raid|dambusters ; Bombing of Tokyo|firebombing of tokyo ; Battle of Wake Island|wake island ; Winter War ; Warsaw Uprising ; Warsaw Ghetto Uprising ; Norwegian Campaign|norway ; Tunisian Campaign|tunisia|battle of tunisia ; Bombing of Darwin|darwin ; Operation Cobra|cobra
+5: Operation Crusader|crusader ; Operation Compass|compass ; Operation Uranus|uranus ; Operation Gomorrah|bombing of hamburg ; Operation Tidal Wave|ploesti raid|ploesti ; Operation Varsity|varsity ; Operation Plunder|plunder ; Operation Goodwood|goodwood ; Battle of the Scheldt|scheldt ; Battle of Java Sea|java sea ; Battle of Malaya|malaya ; Burma Campaign|burma ; Battle of Shanghai|shanghai ; Battle of Nanjing|nanjing|nanking ; Battle of Khalkhin Gol|khalkhin gol ; Battle of Greece|greece ; Battle of Sedan|sedan ; Battle of Eben-Emael|eben emael ; Battle of Rotterdam|rotterdam ; Battle of the Netherlands|netherlands ; Battle of Belgium|belgium ; Battle of Cherbourg|cherbourg ; Rabaul ; Kwajalein ; Guam ; Luzon ; Manila ; Surigao Strait ; Battle off Samar|samar ; Aleutian Islands Campaign|aleutian islands|attu ; Madagascar|battle of madagascar ; Alam Halfa ; Mareth Line|mareth ; Gothic Line ; Gustav Line ; Battle of the Dnieper|dnieper ; Battle of Kiev|kiev ; Rzhev ; Caucasus Campaign|caucasus ; Odessa ; Crimea|crimean offensive ; Vistula-Oder Offensive|vistula oder ; Konigsberg ; Budapest ; Battle of Vienna|vienna ; St Nazaire Raid|st nazaire|operation chariot ; Sinking of the Tirpitz|tirpitz
+6: Operation Little Saturn|little saturn ; Weserubung|operation weseruebung ; Operation Catapult|catapult ; Operation Veritable|veritable ; Operation Grenade|grenade ; Operation Cartwheel|cartwheel ; Operation Ten-Go|ten-go ; Continuation War ; Suomussalmi ; Tali-Ihantala ; Mokra ; Heligoland Bight ; Sirte ; Nijmegen ; Metz ; Brest ; Saint-Lo|st lo ; Hill 112 ; Operation Epsom|epsom ; Operation Charnwood|charnwood ; Walcheren ; Colmar Pocket ; Operation Nordwind|nordwind ; Bougainville ; Makin ; Eniwetok ; Tinian ; Biak ; Morotai ; Mindanao ; Cape Engano ; Sibuyan Sea ; Rennell Island ; Badung Strait ; Balikpapan ; Tarakan ; Timor ; Kiska ; Dutch Harbor ; Diego Suarez ; Medenine ; Wadi Akarit ; Longstop Hill ; Sidi Bou Zid ; Rimini ; Bologna ; Termoli ; Rapido River|rapido ; Volturno ; Messina ; Gela ; Primosole Bridge ; Voronezh ; Rostov ; Kerch ; Narva ; Korsun-Cherkassy Pocket|korsun ; Halbe ; Lake Balaton|operation spring awakening ; Debrecen ; Jassy-Kishinev|iasi-chisinau ; Elsenborn Ridge ; Saint-Vith|st vith ; Calais ; Arras ; Hannut ; Gembloux ; Barents Sea ; North Cape ; Channel Dash ; Bruneval Raid|bruneval ; Operation Frankton|cockleshell heroes ; Operation Freshman ; Operation Colossus ; Prague Offensive|prague ; Changsha ; Wuhan ; Denmark
+@his-roman-emperors
+4: Constantine II ; Constans ; Theodosius II ; Marcian ; Leo I|leo the great ; Zeno ; Anastasius I|anastasius ; Justin I|justin ; Maurice|maurice tiberius ; Phocas ; Heraclius ; Leo III the Isaurian|leo iii|leo the isaurian ; Irene of Athens|irene ; Basil II|basil the bulgar slayer ; Alexios I Komnenos|alexios komnenos|alexios i ; Constantine XI Palaiologos|constantine xi|constantine palaiologos
+5: Constans II ; Justinian II ; Constantine V ; Basil I ; Manuel I Komnenos|manuel komnenos ; Magnentius ; Diadumenian ; Philip II ; Volusianus ; Saloninus ; Severus II ; Maximinus Daza|maximinus ii ; Valentinian II ; Magnus Maximus ; Constantius III ; Leo II ; Basiliscus ; Justin II ; Tiberius II Constantine ; Constantine IV ; Nikephoros I ; John II Komnenos ; Michael VIII Palaiologos ; Herennius Etruscus
+@his-empires
+4: Delhi Sultanate ; Seljuk Empire|seljuk|seljuks|great seljuk ; Golden Horde ; Yuan Dynasty|yuan ; Song Dynasty|song ; Kievan Rus|kievan rus' ; Kingdom of Kush|kush|kushite ; Ayutthaya Kingdom|ayutthaya ; Joseon Dynasty|joseon ; Tokugawa Shogunate|tokugawa ; Habsburg Empire|habsburg monarchy|habsburgs ; Polish-Lithuanian Commonwealth|polish lithuanian commonwealth ; Republic of Venice|venetian empire|venice ; Italian Empire|italian colonial empire ; Second French Empire ; Western Roman Empire ; Soviet Union|ussr|soviet empire ; Nazi Germany|third reich ; Ptolemaic Kingdom|ptolemaic ; Mamluk Sultanate|mamluk
+5: Median Empire|medes|median ; Athenian Empire|delian league ; Mamluk Sultanate ; Ayyubid Sultanate|ayyubid ; Ghaznavid Empire|ghaznavid ; Khwarazmian Empire|khwarazmian ; Almoravid Empire|almoravid ; Almohad Caliphate|almohad ; Ilkhanate ; Chagatai Khanate ; Jin Dynasty ; Liao Dynasty ; Sui Dynasty ; Zhou Dynasty ; Shang Dynasty ; Tibetan Empire ; Uyghur Khaganate ; Avar Khaganate ; Khazar Khaganate|khazars ; Oyo Empire|oyo ; Mutapa Empire|mutapa ; Great Zimbabwe ; Kingdom of Kongo|kongo ; Sokoto Caliphate ; Qajar Dynasty|qajar ; Durrani Empire|durrani ; Champa ; Dai Viet ; Sukhothai ; Bagan Empire|pagan ; Goguryeo ; Silla ; Baekje ; Toltec Empire|toltec ; Iroquois Confederacy ; Palmyrene Empire|palmyra ; Gallic Empire ; Second Mexican Empire|maximilian's mexico ; Grand Duchy of Lithuania ; Nubia
+6: Elamite Empire|elam ; Neo-Sumerian Empire|ur iii|third dynasty of ur ; Urartu ; Lydian Empire|lydia ; Satavahana Empire|satavahana ; Pala Empire|pala ; Rashtrakuta Empire|rashtrakuta ; Pallava Dynasty|pallava ; Ghurid Empire|ghurid ; Idrisid Dynasty|idrisid ; Marinid Dynasty|marinid ; Xia Dynasty|xia ; Xin Dynasty|xin ; Rouran Khaganate|rouran ; Luba Empire|luba ; Lunda Empire|lunda ; Rozvi Empire|rozvi ; Wassoulou Empire|wassoulou ; Toucouleur Empire|toucouleur ; Afsharid Dynasty|afsharid ; Pandya Dynasty|pandya ; Toungoo Empire|toungoo ; Konbaung Dynasty|konbaung ; Yamato ; Tarascan Empire|purepecha empire|tarascan ; Chimu Kingdom|chimu ; Ostrogothic Kingdom|ostrogoths ; Visigothic Kingdom|visigoths ; Kalmar Union ; Belgian Empire ; Haitian Empire ; Empire of Vietnam ; Second Bulgarian Empire ; Mitanni ; Nabataean Kingdom|nabataea ; Antigonid Kingdom

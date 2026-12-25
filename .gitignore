@@ -1,0 +1,4 @@
+src/bank.js
+node_modules/
+*.png
+.env

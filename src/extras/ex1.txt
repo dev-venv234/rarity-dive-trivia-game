@@ -1,0 +1,81 @@
+// ---- GEOGRAPHY (closed sets are already complete: aliases only) ----
+@geo-africa
+=Egypt|arab republic of egypt
+=South Africa|republic of south africa
+=Tanzania|united republic of tanzania
+=Burkina Faso|upper volta
+=Benin|dahomey
+=Republic of the Congo|congo republic|brazzaville
+=Democratic Republic of the Congo|zaire|kinshasa
+=Cape Verde|cabo verde islands
+=Eswatini|kingdom of eswatini
+5: Western Sahara|sahrawi arab democratic republic
+@geo-us-capitals
+=Oklahoma City|okc
+=Salt Lake City|slc
+=Saint Paul|st. paul|saint paul minnesota
+@geo-euro-capitals
+=Brussels|bruxelles|brussel
+=Copenhagen|kobenhavn
+=Lisbon|lisboa
+=Prague|praha
+=Warsaw|warszawa
+=Bucharest|bucuresti
+=Belgrade|beograd
+=Zagreb|agram
+=Rome|roma
+=Athens|athina
+=Moscow|moskva
+=Helsinki|helsingfors
+=Kyiv|kiev|kyiv ukraine
+=Edinburgh|edinburgh scotland
+=Cardiff|caerdydd
+5: Yerevan ; Baku ; Tbilisi
+@geo-asia
+=Taiwan|republic of china|chinese taipei
+=Iran|persia
+=Thailand|siam
+=Myanmar|burma
+=Sri Lanka|ceylon
+=South Korea|rok|south korea republic
+=Vietnam|socialist republic of vietnam
+=Laos|lao pdr|lao people's democratic republic
+=Philippines|the philippines|republic of the philippines
+=Turkey|republic of turkey
+@sci-elements
+=Mercury|quicksilver
+=Sodium|natrium
+=Potassium|kalium
+=Tungsten|wolfram
+=Cesium|caesium
+=Sulfur|brimstone
+// ---- SCIENCE ----
+@sci-muscles
+3: Hip flexors|hip flexor ; Adductors|adductor ; Abductors|abductor ; Intercostals|intercostal|external intercostal ; Latissimus|lat muscle
+4: Digastric ; Rhomboid minor ; Internal intercostals|internal intercostal ; Subclavius ; Nasalis ; Occipitalis ; Triceps surae ; Levator ani ; Flexor carpi radialis ; Flexor carpi ulnaris ; Flexor digitorum superficialis ; Interossei|dorsal interossei ; Medial pterygoid ; Lateral pterygoid ; Sternohyoid ; Omohyoid
+5: Longissimus ; Iliocostalis ; Spinalis ; Semispinalis ; Splenius cervicis ; Longus colli ; Mylohyoid ; Extensor carpi radialis longus ; Extensor carpi radialis brevis ; Extensor carpi ulnaris ; Flexor pollicis longus ; Flexor digitorum longus ; Flexor hallucis longus ; Extensor hallucis longus ; Extensor digitorum longus ; Fibularis brevis|peroneus brevis ; Serratus posterior superior ; Serratus posterior inferior ; Superior oblique ; Inferior oblique ; Medial rectus ; Lateral rectus ; Superior rectus ; Inferior rectus ; Ciliary muscle ; Sphincter pupillae ; Dilator pupillae ; Pronator quadratus ; Abductor pollicis longus ; Extensor pollicis longus ; Extensor pollicis brevis ; Opponens pollicis ; Adductor pollicis ; Abductor pollicis brevis ; Flexor pollicis brevis ; Abductor digiti minimi ; Opponens digiti minimi ; Flexor digiti minimi brevis ; Extensor indicis ; Extensor digiti minimi ; Obturator externus ; Gemellus superior ; Gemellus inferior ; Coccygeus ; Pubococcygeus ; Iliococcygeus ; Puborectalis ; Bulbospongiosus ; Ischiocavernosus ; External anal sphincter|anal sphincter ; Detrusor
+6: Geniohyoid ; Stylohyoid ; Thyrohyoid ; Sternothyroid ; Depressor anguli oris ; Levator anguli oris ; Depressor labii inferioris ; Levator labii superioris ; Zygomaticus minor ; Auricularis ; Rectus capitis posterior major ; Obliquus capitis inferior ; Longissimus capitis ; Semispinalis capitis ; Rotatores ; Interspinales ; Intertransversarii ; Levatores costarum ; Subcostales ; Transversus thoracis ; Tensor veli palatini ; Levator veli palatini ; Palatoglossus ; Genioglossus ; Hyoglossus ; Styloglossus ; Cricothyroid ; Thyroarytenoid ; Vocalis ; Posterior cricoarytenoid ; Lateral cricoarytenoid ; Quadratus plantae ; Flexor digitorum brevis ; Abductor hallucis ; Extensor digitorum brevis ; Fibularis tertius|peroneus tertius ; Psoas minor ; Extensor hallucis brevis ; Flexor hallucis brevis ; Lumbricals of the foot ; Plantar interossei ; Dorsal interossei of the foot ; Transversus abdominis
+@sci-bones
+3: Cervical vertebrae|cervical vertebra|cervical spine ; Thoracic vertebrae|thoracic vertebra|thoracic spine ; Lumbar vertebrae|lumbar vertebra|lumbar spine ; Auditory ossicles|ossicles|ear bones
+4: Floating ribs|floating rib ; True ribs|true rib ; False ribs|false rib ; Innominate bone|os coxa ; Vertebra prominens|c7
+5: Proximal phalanx ; Middle phalanx ; Distal phalanx ; Greater multangular ; Lesser multangular ; Os magnum ; Unciform
+=Capitate|os magnum
+=Hamate|unciform
+@sci-moons
+5: Sinope ; Lysithea ; Carme ; Ananke ; Leda ; Callirrhoe ; Themisto ; Mab ; Cupid ; Perdita ; Prospero ; Setebos ; Stephano ; Trinculo ; Halimede ; Psamathe ; Sao ; Neso ; Laomedeia ; Anthe ; Methone ; Pallene ; Polydeuces
+6: Megaclite ; Taygete ; Chaldene ; Harpalyke ; Kalyke ; Iocaste ; Erinome ; Isonoe ; Praxidike ; Autonoe ; Thyone ; Hermippe ; Aitne ; Eurydome ; Euanthe ; Euporie ; Orthosie ; Sponde ; Kale ; Pasithee ; Hegemone ; Mneme ; Aoede ; Thelxinoe ; Arche ; Kallichore ; Helike ; Carpo ; Eukelade ; Cyllene ; Kore ; Herse ; Dia ; Eupheme ; Valetudo ; Ersa ; Pandia ; Aegir ; Albiorix ; Bebhionn ; Bergelmir ; Bestla ; Erriapus ; Fenrir ; Fornjot ; Greip ; Hati ; Hyrrokkin ; Ijiraq ; Jarnsaxa ; Kari ; Kiviuq ; Loge ; Mundilfari ; Narvi ; Paaliaq ; Siarnaq ; Skathi ; Skoll ; Surtur ; Suttungr ; Tarqeq ; Tarvos ; Thrymr ; Ymir ; Francisco ; Margaret ; Ferdinand ; Hippocamp ; Xiangliu ; Actaea
+// ---- SPORTS ----
+@spo-ball-sports
+3: Flag football ; Touch football ; Spikeball|roundnet ; Beach soccer ; Indoor soccer ; Rugby sevens|sevens ; Mini golf|miniature golf|putt putt ; Foosball|table football|table soccer ; Quadball|quidditch|muggle quidditch
+4: Broomball ; Wheelchair basketball ; Wheelchair rugby|murderball ; Touch rugby ; Beach tennis ; Paddle tennis ; Slowpitch softball ; Stickball ; Punchball ; Box lacrosse ; Ball hockey ; Street hockey ; Nine-ball|9 ball ; Streetball ; Faustball
+5: Kin-ball ; Beach handball ; Gaelic handball ; Tag rugby ; Platform tennis ; Soft tennis ; Throwball ; Gateball ; Carom billiards ; Straight pool ; Newcomb ball ; Paddleball ; Slamball ; Wheelchair tennis ; Water volleyball ; Rackets
+6: Baseball5 ; Three-cushion billiards ; Bar billiards ; Frontenis ; Pallone ; Pallapugno ; Tamburello ; Bat and trap ; Trap ball ; Polocrosse ; Horseball ; Cestoball ; Brannboll ; Lapta ; Kilikiti ; Oina ; Crossnet ; Cageball ; Speedball ; Racketlon ; Jeu de paume ; Longue paume ; Pelota mixteca ; Cuju ; Harpastum ; Episkyros ; Mob football|shrovetide football ; Eton wall game|wall game ; Eton field game|field game ; Pallone col bracciale ; Ba game|kirkwall ba
+@spo-martial-arts
+3: Freestyle wrestling ; Shaolin kung fu|shaolin ; Shotokan ; Grappling ; Submission wrestling
+4: Goju-ryu|goju ryu ; Okinawan karate ; Naginata ; Choy Li Fut ; Hung Gar ; Praying mantis|tanglangquan ; Drunken boxing|zui quan ; Dutch kickboxing ; K-1 ; Vale tudo ; Bare-knuckle boxing|bare knuckle boxing ; HEMA|historical european martial arts ; Pehlwani|kushti ; Mongolian wrestling|bokh|boke
+5: Wado-ryu|wado ryu ; Shito-ryu|shito ryu ; Kajukenbo ; Taekkyon ; Ssireum ; Aikijutsu ; Daito-ryu|daito ryu ; Kobudo ; Muay Boran ; Krabi krabong ; Kuntao ; Panantukan ; Eagle claw ; White crane ; Shootfighting ; Luta livre ; Schwingen ; Oil wrestling|yagli gures ; Jodo ; Battodo ; Bujinkan ; Modern Arnis ; Longsword fencing ; Nguni stick fighting|nguni
+6: Uechi-ryu|uechi ryu ; Kuk Sool Won ; Subak ; Jojutsu ; Sojutsu ; Battojutsu ; Varma kalai ; Malla-yuddha|malla yuddha ; Muay Lao ; Tomoi ; Sikaran ; Southern praying mantis ; Lima Lama ; Defendu ; Canne de combat ; La canne ; Baton francais ; Backhold ; Collar-and-elbow ; Chidaoba ; Koshti pahlavani ; Zurkhaneh ; Shinkendo ; Doce Pares ; Balintawak ; Lameco ; Sayoc Kali ; Pekiti-Tirsia Kali|pekiti tirsia ; Maculele ; Jogo do pau ; Tahtib ; Dambe ; Laamb
+@spo-tennis-majors
+4: Evonne Goolagong|goolagong ; Tracy Austin ; Virginia Wade ; Althea Gibson ; Jana Novotna|novotna ; Mary Pierce ; Sofia Kenin|kenin ; Manuel Santana|santana ; Stan Smith ; John Newcombe|newcombe ; Francesca Schiavone|schiavone
+5: Barbora Krejcikova|krejcikova ; Maria Bueno|bueno ; Maureen Connolly|little mo ; Helen Wills Moody|helen wills ; Suzanne Lenglen|lenglen ; Ann Jones|ann haydon-jones|ann haydon jones ; Sue Barker ; Lew Hoad|hoad ; Jan Kodes|kodes ; Adriano Panatta|panatta ; Jack Kramer ; Don Budge|budge ; Bill Tilden|tilden
+6: Dorothea Lambert Chambers ; Alice Marble ; Louise Brough ; Doris Hart ; Shirley Fry ; Lesley Turner Bowrey ; Francoise Durr ; Nancy Richey ; Mima Jausovec ; Barbara Jordan ; Chris O'Neil ; Kerry Reid ; Brian Teacher ; Johan Kriek ; Vitas Gerulaitis ; Roscoe Tanner ; Tony Roche ; Frank Sedgman ; Tony Trabert ; Jack Crawford ; Ashley Cooper ; Neale Fraser ; Alex Olmedo ; Andres Gimeno ; Mark Edmondson
